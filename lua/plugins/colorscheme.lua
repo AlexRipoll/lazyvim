@@ -2,7 +2,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "gruvbox-material",
+      colorscheme = "vague",
     },
   },
   { "sainnhe/gruvbox-material" },
@@ -46,7 +46,23 @@ return {
       },
     },
   },
-
+  {
+    "ribru17/bamboo.nvim",
+    lazy = false, -- load immediately
+    priority = 1000, -- make sure it runs before other high-priority defaults
+    -- config = function()
+    --   require("bamboo").setup({
+    --     style = "multiplex", -- choose the 'greener' variant
+    --     -- any other options you want, e.g.
+    --     -- transparent = false,
+    --     -- dim_inactive = false,
+    --   })
+    --   require("bamboo").load() -- actually apply the theme
+    -- end,
+  },
+  { "jacoborus/tender.vim" },
+  { "xero/miasma.nvim" },
+  { "vague-theme/vague.nvim" },
   { "rebelot/kanagawa.nvim" },
   {
     "marko-cerovac/material.nvim",
