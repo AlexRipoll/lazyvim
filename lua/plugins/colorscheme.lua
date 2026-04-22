@@ -1,10 +1,10 @@
 return {
-  {
-    "LazyVim/LazyVim",
-    opts = {
-      colorscheme = "vague",
-    },
-  },
+  -- {
+  --   "LazyVim/LazyVim",
+  --   opts = {
+  --     colorscheme = "monokai-pro-ristretto",
+  --   },
+  -- },
   { "sainnhe/gruvbox-material" },
   { "savq/melange-nvim" },
   { "cocopon/iceberg.vim" },
@@ -14,6 +14,11 @@ return {
   { "navarasu/onedark.nvim" },
   { "EdenEast/nightfox.nvim" },
   { "morhetz/gruvbox" },
+  {
+    "loctvl842/monokai-pro.nvim",
+    lazy = false,
+    priority = 1000,
+  },
   {
     "catppuccin/nvim",
     -- lazy = true,
