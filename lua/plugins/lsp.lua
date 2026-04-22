@@ -7,7 +7,10 @@ return {
       ---@type lspconfig.options
       servers = {
         -- pyright will be automatically installed with mason and loaded with lspconfig
-        rust_analyzer = {},
+        rust_analyzer = {
+          procMacro = { enable = true },
+          cargo = { buildScripts = { enable = true } },
+        },
         gopls = {
           -- analyses = {
           --   unusedparams = true,
