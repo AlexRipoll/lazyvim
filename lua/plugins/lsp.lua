@@ -12,13 +12,18 @@ return {
           cargo = { buildScripts = { enable = true } },
         },
         gopls = {
-          -- analyses = {
-          --   unusedparams = true,
-          -- },
-          completeUnimported = true,
-          gofumpt = true,
-          staticcheck = true,
-          usePlaceholders = true,
+          settings = {
+            gopls = {
+              buildFlags = { "-tags=integration" },
+              -- analyses = {
+              --   unusedparams = true,
+              -- },
+              completeUnimported = true,
+              gofumpt = true,
+              staticcheck = true,
+              usePlaceholders = true,
+            },
+          },
         },
         solang = {},
         tsserver = {},
